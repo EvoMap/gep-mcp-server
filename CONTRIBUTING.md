@@ -57,7 +57,7 @@ contribution.
 git clone git@github.com:EvoMap/gep-mcp-server.git
 cd gep-mcp-server
 npm install
-npm test                      # vitest run (needs Node >= 22.12)
+npm test                      # vitest run
 node src/index.js             # local MCP server (stdio transport)
 ```
 

@@ -38,7 +38,7 @@
     "url": "https://github.com/EvoMap/gep-mcp-server"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=22.12.0"
   },
   "dependencies": {
     "@evomap/gep-sdk": "^1.15.0",
