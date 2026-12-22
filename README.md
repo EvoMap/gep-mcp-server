@@ -163,7 +163,8 @@ footing.
 
 ## Requirements
 
-- Node.js >= 18.0.0
+- Node.js >= 18.0.0 to run the server (stdio transport).
+- Node.js >= 22.12 to run the test suite (`npm test`), because the test toolchain (vitest 5) requires it. CI runs on Node 22 only, so Node 18/20 are supported by declaration but not covered by CI.
 
 ## Releasing
 

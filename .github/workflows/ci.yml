@@ -18,7 +18,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        node-version: ['18', '20', '22']
+        # vitest 5 requires Node ^22.12 || ^24 || >=26, so the test matrix
+        # starts at 22. The published package still declares node >=18 for
+        # the stdio runtime; only the test toolchain moved up.
+        node-version: ['22']
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
 
